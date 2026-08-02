@@ -1,0 +1,6 @@
+{
+  "name": "ServiceNow GRC & IRM Mastery Studio",
+  "description": "Interactive learning and certification preparation platform for ServiceNow IRM, GRC, SecOps, ITSM, and ITAM with hands-on scenario labs, automated audit trails, real-time incident response, and performance analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
